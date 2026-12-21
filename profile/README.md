@@ -2,58 +2,64 @@
 
 # Famitry Organization
 
-### Tecnología educativa construida con rigor
+### Soluciones de software con visión, diseño y propósito
 
-<sub>Aprendizaje · Matemática verificable · Privacidad por diseño</sub>
+<sub>Software · Datos · Automatización · Experiencias digitales</sub>
 
 </div>
 
+![Arquitectura digital de Famitry](./assets/famitry-software.png)
+
 ```text
-╭──────────────────────────────────────────────────────────────────────╮
-│  Diseñamos tecnología que convierte datos de aprendizaje en          │
-│  experiencias claras, útiles y responsables para la educación.       │
-╰──────────────────────────────────────────────────────────────────────╯
+╔══════════════════════════════════════════════════════════════════════╗
+║                          F A M I T R Y                               ║
+║                                                                      ║
+║     IDEA ──► ESTRATEGIA ──► SOFTWARE ──► IMPACTO                    ║
+║                                                                      ║
+║     Construimos soluciones digitales que funcionan en el mundo real. ║
+╚══════════════════════════════════════════════════════════════════════╝
 ```
 
-## Nuestro enfoque
+## Construimos lo que impulsa tu siguiente paso
 
-En Famitry desarrollamos herramientas educativas donde la tecnología está al
-servicio de docentes y estudiantes. Cuidamos tanto la experiencia de uso como
-la trazabilidad de las decisiones que toma cada sistema.
+Famitry es una organización dedicada a diseñar y construir soluciones de
+software. Convertimos retos complejos en productos digitales claros,
+confiables y preparados para crecer.
 
-| Principio | Cómo lo aplicamos |
+Trabajamos desde la idea hasta la operación: estrategia, arquitectura,
+desarrollo, automatización y mejora continua.
+
+| Área | En qué aportamos |
 | :-- | :-- |
-| **Rigor** | Las respuestas matemáticas se verifican con un motor simbólico; un modelo de lenguaje no califica. |
-| **Privacidad** | Minimizamos los datos personales y trabajamos con identidades seudonimizadas. |
-| **Autonomía tecnológica** | Priorizamos soluciones locales, auditables y sin servicios de IA de pago. |
-| **Diseño inclusivo** | Creamos interfaces claras, accesibles y centradas en el recorrido de aprendizaje. |
+| **Producto digital** | Plataformas, aplicaciones web y experiencias centradas en las personas. |
+| **Ingeniería de software** | Arquitecturas mantenibles, seguras y listas para evolucionar. |
+| **Automatización y datos** | Procesos más ágiles, información útil y decisiones trazables. |
+| **Tecnología aplicada** | Soluciones digitales conectadas con necesidades reales de cada organización. |
+
+## Cómo trabajamos
+
+```text
+  Descubrir          Diseñar           Construir          Evolucionar
+      │                  │                   │                  │
+      └──── contexto ───┴──── producto ──────┴──── resultados ──┘
+```
+
+Cada decisión técnica busca equilibrar utilidad, calidad y sostenibilidad.
+Priorizamos la comunicación directa, el diseño intencional y código que otras
+personas puedan comprender y mantener.
 
 ## Proyecto destacado
 
-<table>
-  <tr>
-    <td width="72" align="center">∑</td>
-    <td>
-      <strong><a href="https://github.com/Famitry-Organization/SisMath">SisMath</a></strong><br />
-      Sistema de nivelación en <strong>Cálculo Diferencial</strong> integrado con Moodle mediante LTI 1.3. Combina diagnóstico adaptativo, práctica guiada, seguimiento por habilidad y retroalimentación matemática verificable.
-    </td>
-  </tr>
-</table>
+### [SisMath](https://github.com/Famitry-Organization/SisMath)
 
-```text
-Moodle ── LTI 1.3 ──► SisMath ──► diagnóstico · práctica · retroalimentación
-                              │
-                              └──► SymPy · TRI/CAT · BKT · modelos locales
-```
-
-## Compromiso
-
-Construimos software educativo confiable: la matemática se valida, la
-privacidad se protege desde el diseño y la inteligencia artificial acompaña el
-aprendizaje sin reemplazar el criterio académico.
+Sistema de nivelación en Cálculo Diferencial integrado con Moodle mediante LTI
+1.3. Representa nuestra forma de construir: un producto especializado, con
+tecnología verificable y una experiencia centrada en su comunidad.
 
 ---
 
+> **Tecnología con dirección. Software que genera valor.**
+
 <div align="center">
-  <sub>Famitry Organization · Proyecto dirigido por Daniel Gualan</sub>
+  <sub>Famitry Organization · Dirección: Daniel Gualan</sub>
 </div>
