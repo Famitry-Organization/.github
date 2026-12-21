@@ -12,11 +12,15 @@
 
 </div>
 
+<p align="center">
+  <img src="./assets/deep-signal.svg" alt="Señal profunda de Famitry: consola retro animada" width="100%" />
+</p>
+
 ```text
 ┌─────────────────────────────────────────────────────────────────────┐
 │  SISTEMA:          FAMITRY / ORGANIZATION                            │
-│  ESTADO:           OPERATIVO                                         │
-│  SEÑAL:            SOLUCIONES DIGITALES CONSTRUIDAS PARA PERDURAR    │
+│  ESTADO:           OPERATIVO / CAPA PROFUNDA                         │
+│  SEÑAL:            SOFTWARE CONSTRUIDO MÁS ALLÁ DE LA SUPERFICIE     │
 │  ACCESO:           COLABORACIÓN CON PROPÓSITO                        │
 └─────────────────────────────────────────────────────────────────────┘
 ```
