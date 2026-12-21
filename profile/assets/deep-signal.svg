@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Señal profunda de Famitry</title>
+  <desc id="desc">Una consola retro animada que representa sistemas digitales en profundidad.</desc>
+  <defs>
+    <linearGradient id="abyss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050b0b"/>
+      <stop offset=".55" stop-color="#071516"/>
+      <stop offset="1" stop-color="#010303"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#0b3d35" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#7affbd"/>
+      <stop offset="1" stop-color="#0b3d35" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="9"/></filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0H0V40" fill="none" stroke="#2be18b" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+    <style>
+      .rain { fill:#6cffaf; font: 13px monospace; opacity:.42; }
+      .tiny { fill:#95cfae; font: 11px monospace; letter-spacing:1.4px; }
+      .label { fill:#d8ffe4; font: bold 17px monospace; letter-spacing:3px; }
+      .pulse { animation:pulse 2.7s ease-in-out infinite; transform-origin:center; }
+      .scan { animation:scan 4s linear infinite; }
+      .drift { animation:drift 9s ease-in-out infinite alternate; }
+      @keyframes pulse { 50% { opacity:.25; } }
+      @keyframes scan { from { transform:translateY(-80px); } to { transform:translateY(430px); } }
+      @keyframes drift { to { transform:translateX(65px); } }
+      @media (prefers-reduced-motion: reduce) { .pulse,.scan,.drift { animation:none; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#abyss)"/>
+  <rect width="1200" height="360" fill="url(#grid)" opacity=".48"/>
+  <path d="M0 270 C140 210 245 330 405 265 S690 180 850 270 S1060 325 1200 232 V360H0Z" fill="#06201b" opacity=".78" class="drift"/>
+  <path d="M0 305 C190 225 300 350 500 285 S840 205 1200 292" fill="none" stroke="#167b59" stroke-opacity=".48" stroke-width="2" class="drift"/>
+  <path d="M0 314 C190 234 300 359 500 294 S840 214 1200 301" fill="none" stroke="#9effc6" stroke-opacity=".22" stroke-width="1" class="drift"/>
+
+  <g class="rain">
+    <text x="48" y="-10">01001101<tspan x="48" dy="22">//::[</tspan><tspan x="48" dy="22">101011</tspan><tspan x="48" dy="22">{::}</tspan><animateTransform attributeName="transform" type="translate" from="0 -30" to="0 420" dur="5.4s" repeatCount="indefinite"/></text>
+    <text x="174" y="-80">::0010<tspan x="174" dy="23">[core]</tspan><tspan x="174" dy="23">110101</tspan><animateTransform attributeName="transform" type="translate" from="0 -80" to="0 470" dur="7.1s" repeatCount="indefinite"/></text>
+    <text x="1012" y="-40">{net}<tspan x="1012" dy="22">0101</tspan><tspan x="1012" dy="22">:://</tspan><animateTransform attributeName="transform" type="translate" from="0 -40" to="0 450" dur="6.2s" repeatCount="indefinite"/></text>
+    <text x="1122" y="-120">001<tspan x="1122" dy="22">[ok]</tspan><tspan x="1122" dy="22">011</tspan><animateTransform attributeName="transform" type="translate" from="0 -120" to="0 500" dur="8.3s" repeatCount="indefinite"/></text>
+  </g>
+
+  <g transform="translate(130 86)">
+    <rect width="940" height="154" rx="3" fill="#030c0a" fill-opacity=".87" stroke="#3cff9b" stroke-opacity=".55"/>
+    <path d="M0 29H940" stroke="#3cff9b" stroke-opacity=".32"/>
+    <circle cx="18" cy="15" r="4" fill="#63ffac" class="pulse"/>
+    <circle cx="34" cy="15" r="4" fill="#2f8259"/>
+    <text x="52" y="19" class="tiny">FAMITRY://DEEP_SIGNAL/UPLINK</text>
+    <text x="50" y="72" class="label">SYSTEMS BELOW THE SURFACE</text>
+    <text x="52" y="102" class="tiny">SOFTWARE  ·  ARCHITECTURE  ·  AUTOMATION  ·  DIGITAL PRODUCTS</text>
+    <text x="52" y="129" class="tiny">STATUS: ONLINE  //  DEPTH: UNDEFINED  //  ACCESS: INTENTIONAL</text>
+    <path d="M650 73H870" stroke="url(#glow)" stroke-width="2" class="pulse"/>
+    <circle cx="760" cy="73" r="7" fill="#7affbd" class="pulse"/>
+  </g>
+
+  <rect x="0" y="0" width="1200" height="3" fill="#85ffc0" opacity=".22" class="scan"/>
+  <text x="26" y="338" class="tiny">SIGNAL RECEIVED / BUILD WITH INTENTION / 00:00:00</text>
+  <text x="1028" y="338" class="tiny">FAMITRY_01</text>
+</svg>
