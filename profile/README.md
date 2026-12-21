@@ -1,34 +1,65 @@
+<div align="center">
+
 # Famitry Organization
 
-## Tecnología educativa con propósito
+### Soluciones de software con visión, diseño y propósito
 
-Desarrollamos herramientas para fortalecer el aprendizaje, con una mirada responsable sobre la tecnología, los datos y la experiencia de quienes enseñan y aprenden.
+<sub>Software · Datos · Automatización · Experiencias digitales</sub>
 
-Nuestro proyecto principal es *SisMath, un sistema de nivelación en **Cálculo Diferencial* integrado con Moodle mediante LTI 1.3.
+</div>
 
-### SisMath
+![Arquitectura digital de Famitry](./assets/famitry-software.png)
 
-SisMath ayuda a identificar el punto de partida de cada estudiante, orientar su práctica y ofrecer retroalimentación matemática verificable.
+```text
+╔══════════════════════════════════════════════════════════════════════╗
+║                          F A M I T R Y                               ║
+║                                                                      ║
+║     IDEA ──► ESTRATEGIA ──► SOFTWARE ──► IMPACTO                    ║
+║                                                                      ║
+║     Construimos soluciones digitales que funcionan en el mundo real. ║
+╚══════════════════════════════════════════════════════════════════════╝
+```
 
-- Diagnóstico y práctica adaptativa.
-- Integración con Moodle.
-- Matemática validada con SymPy.
-- Tutoría en español con modelos locales y alternativas sin IA.
-- Protección de la privacidad mediante identidades seudonimizadas.
+## Construimos lo que impulsa tu siguiente paso
 
-[Conocer SisMath →](https://github.com/Famitry-Organization/SisMath)
+Famitry es una organización dedicada a diseñar y construir soluciones de
+software. Convertimos retos complejos en productos digitales claros,
+confiables y preparados para crecer.
+
+Trabajamos desde la idea hasta la operación: estrategia, arquitectura,
+desarrollo, automatización y mejora continua.
+
+| Área | En qué aportamos |
+| :-- | :-- |
+| **Producto digital** | Plataformas, aplicaciones web y experiencias centradas en las personas. |
+| **Ingeniería de software** | Arquitecturas mantenibles, seguras y listas para evolucionar. |
+| **Automatización y datos** | Procesos más ágiles, información útil y decisiones trazables. |
+| **Tecnología aplicada** | Soluciones digitales conectadas con necesidades reales de cada organización. |
+
+## Cómo trabajamos
+
+```text
+  Descubrir          Diseñar           Construir          Evolucionar
+      │                  │                   │                  │
+      └──── contexto ───┴──── producto ──────┴──── resultados ──┘
+```
+
+Cada decisión técnica busca equilibrar utilidad, calidad y sostenibilidad.
+Priorizamos la comunicación directa, el diseño intencional y código que otras
+personas puedan comprender y mantener.
+
+## Proyecto destacado
+
+### [SisMath](https://github.com/Famitry-Organization/SisMath)
+
+Sistema de nivelación en Cálculo Diferencial integrado con Moodle mediante LTI
+1.3. Representa nuestra forma de construir: un producto especializado, con
+tecnología verificable y una experiencia centrada en su comunidad.
 
 ---
 
-### Nuestros principios
+> **Tecnología con dirección. Software que genera valor.**
 
-| Principio | Compromiso |
-|---|---|
-| Rigor académico | La matemática y las decisiones de evaluación se verifican con el motor del sistema. |
-| Privacidad | Diseñamos para minimizar y proteger los datos de aprendizaje. |
-| Tecnología responsable | Priorizamos soluciones locales, auditables y sin dependencias innecesarias. |
-| Accesibilidad | Construimos experiencias claras, inclusivas y útiles para la comunidad educativa. |
-
----
-
-© Famitry Organization · Tecnología para aprender mejor
+<div align="center">
+  <sub>Famitry Organization · Dirección: Daniel Gualan</sub>
+</div>
