@@ -1,64 +1,70 @@
 <div align="center">
 
-# Famitry Organization
-
-### Soluciones de software con visión, diseño y propósito
-
-<sub>Software · Datos · Automatización · Experiencias digitales</sub>
+```text
+███████╗ █████╗ ███╗   ███╗██╗████████╗██████╗ ██╗   ██╗
+██╔════╝██╔══██╗████╗ ████║██║╚══██╔══╝██╔══██╗╚██╗ ██╔╝
+█████╗  ███████║██╔████╔██║██║   ██║   ██████╔╝ ╚████╔╝
+██╔══╝  ██╔══██║██║╚██╔╝██║██║   ██║   ██╔══██╗  ╚██╔╝
+██║     ██║  ██║██║ ╚═╝ ██║██║   ██║   ██║  ██║   ██║
+╚═╝     ╚═╝  ╚═╝╚═╝     ╚═╝╚═╝   ╚═╝   ╚═╝  ╚═╝   ╚═╝
+```
+`// SOFTWARE SYSTEMS · DIGITAL INFRASTRUCTURE · SELECTED COLLABORATION`
 
 </div>
 
-![Arquitectura digital de Famitry](./assets/famitry-software.png)
-
 ```text
-╔══════════════════════════════════════════════════════════════════════╗
-║                          F A M I T R Y                               ║
-║                                                                      ║
-║     IDEA ──► ESTRATEGIA ──► SOFTWARE ──► IMPACTO                    ║
-║                                                                      ║
-║     Construimos soluciones digitales que funcionan en el mundo real. ║
-╚══════════════════════════════════════════════════════════════════════╝
+┌─────────────────────────────────────────────────────────────────────┐
+│  SISTEMA:          FAMITRY / ORGANIZATION                            │
+│  ESTADO:           OPERATIVO                                         │
+│  SEÑAL:            SOLUCIONES DIGITALES CONSTRUIDAS PARA PERDURAR    │
+│  ACCESO:           COLABORACIÓN CON PROPÓSITO                        │
+└─────────────────────────────────────────────────────────────────────┘
 ```
 
-## Construimos lo que impulsa tu siguiente paso
+## `>_ inicializar`
 
-Famitry es una organización dedicada a diseñar y construir soluciones de
-software. Convertimos retos complejos en productos digitales claros,
-confiables y preparados para crecer.
+No construimos software para llenar espacio. Diseñamos sistemas, productos y
+automatizaciones para organizaciones que necesitan resolver problemas reales
+con claridad técnica, criterio y visión de largo plazo.
 
-Trabajamos desde la idea hasta la operación: estrategia, arquitectura,
-desarrollo, automatización y mejora continua.
+```text
+ input:  complejidad
+ process: estrategia → arquitectura → construcción → evolución
+ output: software útil, mantenible y listo para crecer
+```
 
-| Área | En qué aportamos |
+## `>_ capacidades`
+
+| Módulo | Descripción |
 | :-- | :-- |
-| **Producto digital** | Plataformas, aplicaciones web y experiencias centradas en las personas. |
-| **Ingeniería de software** | Arquitecturas mantenibles, seguras y listas para evolucionar. |
-| **Automatización y datos** | Procesos más ágiles, información útil y decisiones trazables. |
-| **Tecnología aplicada** | Soluciones digitales conectadas con necesidades reales de cada organización. |
+| `PRODUCT.SYSTEMS` | Plataformas, aplicaciones web y productos digitales. |
+| `AUTOMATION.PIPELINES` | Procesos conectados, flujos eficientes y menos fricción operativa. |
+| `DATA.SIGNALS` | Información estructurada para decisiones trazables. |
+| `ARCHITECTURE.CORE` | Bases técnicas seguras, mantenibles y preparadas para evolucionar. |
 
-## Cómo trabajamos
+## `>_ protocolo`
 
 ```text
-  Descubrir          Diseñar           Construir          Evolucionar
-      │                  │                   │                  │
-      └──── contexto ───┴──── producto ──────┴──── resultados ──┘
+ [01] ESCUCHAR       entender el contexto antes de escribir una línea
+ [02] DISEÑAR        convertir la necesidad en una solución legible
+ [03] CONSTRUIR      implementar con precisión, pruebas y criterio
+ [04] EVOLUCIONAR    mejorar sin perder el control del sistema
 ```
 
-Cada decisión técnica busca equilibrar utilidad, calidad y sostenibilidad.
-Priorizamos la comunicación directa, el diseño intencional y código que otras
-personas puedan comprender y mantener.
-
-## Proyecto destacado
+## `>_ proyecto_en_señal`
 
 ### [SisMath](https://github.com/Famitry-Organization/SisMath)
 
 Sistema de nivelación en Cálculo Diferencial integrado con Moodle mediante LTI
-1.3. Representa nuestra forma de construir: un producto especializado, con
-tecnología verificable y una experiencia centrada en su comunidad.
+1.3. Un ejemplo de software especializado: diagnóstico adaptativo, práctica
+guiada y matemática verificable.
 
----
-
-> **Tecnología con dirección. Software que genera valor.**
+```text
+╭─ ACCESS NOTICE ─────────────────────────────────────────────────────╮
+│  Las mejores colaboraciones empiezan con un problema bien definido.  │
+│  Si tienes uno, estás en el lugar correcto.                          │
+╰─────────────────────────────────────────────────────────────────────╯
+```
 
 <div align="center">
   <sub>Famitry Organization · Dirección: Daniel Gualan</sub>
