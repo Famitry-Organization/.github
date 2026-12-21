@@ -13,19 +13,21 @@
 </div>
 
 <p align="center">
-  <img src="./assets/deep-signal.svg" alt="Señal profunda de Famitry: consola retro animada" width="100%" />
+  <a href="https://famitry-organization.github.io/.github/idea-map.html">
+    <img src="./assets/deep-signal.svg" alt="Abrir mapa interactivo de señales de Famitry" width="100%" />
+  </a>
 </p>
 
 <table>
   <tr>
     <td width="58%" valign="top">
-      <a href="./assets/abyss-archive.png">
+      <a href="https://famitry-organization.github.io/.github/idea-map.html">
         <img src="./assets/abyss-archive.png" alt="Archivo visual abisal de Famitry" width="100%" />
       </a>
       <sub>ARCHIVO VISUAL / 001 · INFRAESTRUCTURA BAJO PRESIÓN</sub>
     </td>
     <td width="42%" valign="top">
-      <a href="./assets/field-map.png">
+      <a href="https://famitry-organization.github.io/.github/idea-map.html">
         <img src="./assets/field-map.png" alt="Mapa de campo conceptual de Famitry" width="100%" />
       </a>
       <sub>MAPA DE CAMPO / 002 · SEÑALES, FLUJOS Y ESTRUCTURA</sub>
